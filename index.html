@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme color" content="#e9450">
+    <meta name="description" content="DevStore - Toko online karya digital siswa">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1>DevStore</h1>
+        <p>Karya Digital Buatan Siswa</p>
+    </header>
+
+    <main class="product-grid">
+        <article class="card">
+            <span class="card-icon"></span>
+            <h3>Game petualqngan</h3>
+            <p class="card-desc">Game platformer seru dengan 5 level</p>
+            <p class="card-price">50.000</p>
+            <button onclick="handleBeli('Game Petualangan')">Beli</button>
+        </article>
+
+        <article class="card">
+            <span class="card-icon"></span>
+            <h3>Website portofolio</h3>
+            <p class="card-desc">Tamplate portofolio moderen untuk showcase</p>
+            <p class="card-price">75.000</p>
+            <button onclick="handleBeli('Website Portofolio')">Beli</button>
+        </article>
+
+        <article class="card">
+            <span class="card-icon"></span>
+            <h3>Design UI kit</h3>
+            <p class="card-desc">Komponen desain siap pakai untuk project</p>
+            <p class="card-price">30.000</p>
+            <button onclick="handleBeli('Design UI kit')">Beli</button>
+        </article>
+
+        <article class="card">
+            <span class="card-icon"></span>
+            <h3>ChatBot AI</h3>
+            <p class="card-desc">Bot pintar untuk menyelesaikan soal soal pembelajaran</p>
+            <p class="card-price">1000.000</p>
+            <button onclick="handleBeli('Chat Bot AI')">Beli</button>
+        </article>
+    </main>
+
+    <button id="btn-install" class="instal-btn" hidden>Install App</button>
+    <footer>
+        <p>© 2026 DevStore - Project pwa kelas cooding</p>
+    </footer>
+    <script src ="script.js"></script>
+</body>
+</html>
